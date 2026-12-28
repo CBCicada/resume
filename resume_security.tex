@@ -106,10 +106,10 @@
     {IMA-BPF: eBPF Program Integrity in the Linux Kernel}{September 2025 -- Present}
     {Kernel Security Researcher, UIUC $|$ Advisor: Prof. Tianyin Xu $|$ With IBM Research}{\textnormal{\href{https://github.com/CBCicada/ebpf-ima-eval-public}{\underline{[code]}} \href{https://lpc.events/event/20/contributions/2591/}{\underline{[LPC '26 talk]}} \href{https://lore.kernel.org/linux-integrity/20261228084816.60894-1-linux@cbcicada.com/}{\underline{[RFC patch]}}}}
   \resumeItemListStart
-    \resumeItem{Built an IMA prototype for policy-based eBPF appraisal with PKCS\#7 signatures and TPM-backed attestation. Submitted an upstream RFC to record instruction digests and signature verdicts for \textbf{BPF load attempts}.}
+    \resumeItem{Built an IMA prototype for policy-based eBPF appraisal with PKCS\#7 signatures and TPM-backed attestation.}
     \resumeItem{Built \textbf{race-safe reappraisal and revocation} of resident eBPF programs using retained integrity metadata and RCU; removed references across links, pins, file descriptors, tail-call maps, and cgroup attachments.}
     \resumeItem{Integrated signed loading and recovery with Cilium; evaluated vulnerable datapath remediation and a concealed \textbf{eBPF rootkit} with zero residual programs across 34 purge configurations; wrote the resulting manuscript as first author.}
-    \resumeItem{Separately reproducing OS-CFI's origin-sensitive design to evaluate \textbf{Linux kernel control-flow integrity} with eBPF.}
+    \resumeItem{Working with Linux integrity maintainer Mimi Zohar to upstream the measurement component of IMA-BPF. Submitted an RFC patch to record instruction digests and signature verdicts for \textbf{BPF load attempts}.}
   \resumeItemListEnd
 
   \resumeSubheading
@@ -162,7 +162,7 @@
 \begin{itemize}[leftmargin=0.15in,label={}]
   \small{\item{
     \textbf{Security:} Program analysis, reverse engineering, binary exploitation, exploit development \\
-    \textbf{Systems:} Linux kernel, eBPF, IMA, TPM, RCU, LLVM, Cilium, container networking \\
+    \textbf{Systems:} Linux kernel integrity (IMA), eBPF, TPM, RCU, LLVM, Cilium, container networking \\
     \textbf{Languages:} C, C++, Python, Go, Bash, x86 and RISC-V Assembly, SystemVerilog \\
     \textbf{Certifications:} OSED, OSCP+, Certified CyberDefender (CCD)
   }}
