@@ -103,13 +103,13 @@
 \section{Research Experience}
 \resumeSubHeadingListStart
   \resumeSubheading
-    {Kernel Security Researcher}{September 2025 -- Present}
-    {UIUC $|$ Advisor: Prof. Tianyin Xu $|$ In collaboration with IBM Research}{\textnormal{\href{https://github.com/CBCicada/ebpf-ima-eval-public}{\underline{[code]}} \href{https://lpc.events/event/20/contributions/2591/}{\underline{[LPC '26 talk]}}}}
+    {IMA-BPF: eBPF Program Integrity in the Linux Kernel}{September 2025 -- Present}
+    {Kernel Security Researcher, UIUC $|$ Advisor: Prof. Tianyin Xu $|$ With IBM Research}{\textnormal{\href{https://github.com/CBCicada/ebpf-ima-eval-public}{\underline{[code]}} \href{https://lpc.events/event/20/contributions/2591/}{\underline{[LPC '26 talk]}} \href{https://lore.kernel.org/linux-integrity/20261228084816.60894-1-linux@cbcicada.com/}{\underline{[RFC patch]}}}}
   \resumeItemListStart
-    \resumeItem{Designed and implemented \textbf{Linux kernel IMA extensions} for policy-controlled eBPF loading, measurement, and appraisal, with PKCS\#7 signature verification and TPM-backed attestation.}
+    \resumeItem{Built an IMA prototype for policy-based eBPF appraisal with PKCS\#7 signatures and TPM-backed attestation. Submitted an upstream RFC to record instruction digests and signature verdicts for \textbf{BPF load attempts}.}
     \resumeItem{Built \textbf{RCU-based, race-safe reappraisal and revocation} of resident eBPF programs; removed references across links, pins, file descriptors, tail-call maps, and cgroup attachments.}
     \resumeItem{Integrated signed loading and recovery with \textbf{Cilium's networking datapath}; evaluated remediation across 34 purge configurations with zero residual eBPF programs; wrote the resulting manuscript as first author.}
-    \resumeItem{Reproducing OS-CFI's origin-sensitive design to evaluate \textbf{eBPF-based Linux kernel control-flow integrity}.}
+    \resumeItem{Separately reproducing OS-CFI's origin-sensitive design to evaluate \textbf{Linux kernel control-flow integrity} with eBPF.}
   \resumeItemListEnd
 
   \resumeSubheading
